@@ -39,7 +39,7 @@ This repository includes three datasets.
 | `barcode` | The barcode from the 10x GEM |
 | `sequence_id` | Sequence ID assigned in processed 10x Genomics dataset |
 | `animal_id` | Unique ID for individual SC01 mice {m1, m2, ..., m6} |
-| `cluster` | cluster ID pairing B cells derived from the same clonal lineage |
+| `cluster` | cluster ID pairing B cells derived from the same clonal lineage following the nomenclature: "animal-ID_mouseIGHV_mouseIGKV_#clone_#sequence" |
 | `LCDR3_length` | LCDR3 length (aa) in Kabat (IMGT length -2) |
 | `HCDR3_length` | HCDR3 length (aa) in Kabat (IMGT length -2) |
 <br>
@@ -54,7 +54,7 @@ This repository includes three datasets.
 | `animal_id` | Unique ID for vaccine-recipient SC01 mice, following the nomenclature as XX-Y {XX = group_id ; Y = #unique number} e.g. BB-15 |
 | `AgBC1` | Antigen-specific barcode 1 (KO probe UMI count; >100 = GT++KO+ positive) |
 | `epitope_specific` | TRUE (GT++KO-) or FALSE (GT++KO+), KO-positive MBCs are determined bioinformatically with 561c-KO probe UMI counts greater than 100 |
-| `cluster` | cluster ID pairing MBCs derived from a single progenitor B cell |
+| `cluster` | cluster ID pairing MBCs derived from a single progenitor B cell following the nomenclature: "animal-ID_mouseIGHV_mouseIGKV_#clone_#sequence" |
 | `timepoint` | Weeks post priming. 6 (group B), 12 (groups BB and BP) |
 | `vaccine_regimen` | Prime (561c-GT1 >> ), GT1-boost (561c-GT1 >> 561c-GT1), PBS-boost (561c-GT1 >> PBS) |
 | `group_id` | Prime (B), GT1-boost (BB), PBS-boost (BP) |
